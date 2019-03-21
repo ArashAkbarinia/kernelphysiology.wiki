@@ -39,3 +39,7 @@ for stack in range(3):
 ![Results](https://www.dropbox.com/preview/Jobs/Giessen/WikiPictures/nonbinary_gt.svg)
 <img src="https://www.dropbox.com/preview/Jobs/Giessen/WikiPictures/nonbinary_gt.svg">
 
+ * Similar findings for natural versus man-made objects:
+   * The primary accuracy reaches 90%
+   * The man-made versus natural ranges between 90 to 98%.
+
